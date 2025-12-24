@@ -1,0 +1,59 @@
+.page {
+  background: linear-gradient(to bottom, #1a2a6c, #b21f1f, #fdbb2d);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Arial", sans-serif;
+  overflow: hidden;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  position: relative;
+  max-width: 350px;
+}
+.card__title {
+  color: #d4145a;
+  font-size: 2.5rem;
+  margin: 0;
+}
+.card__decoration {
+  font-size: 4rem;
+  margin: 1rem 0;
+}
+.card__button {
+  background: #228b22;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card__button--glow {
+  box-shadow: 0 0 15px #228b22;
+}
+.card__button--glow:hover {
+  transform: scale(1.1);
+  background: rgb(44.0231213873, 179.9768786127, 44.0231213873);
+}
+.card__snow {
+  margin-top: 1rem;
+  color: skyblue;
+  animation: blink 2s infinite;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}/*# sourceMappingURL=main.css.map */
